@@ -1,0 +1,1 @@
+python3 pizza_pricing.py sample_prices.txt
